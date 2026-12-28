@@ -1,0 +1,177 @@
+# /shopeditor ile oyun icinden duzenlenir. price = alis fiyati
+kategoriler:
+  bloklar:
+    isim: "<gray><bold>Bloklar"
+    ikon: STONE
+    slot: 10
+    urunler:
+      STONE: 3
+      COBBLESTONE: 2
+      DEEPSLATE: 3
+      DIRT: 1
+      GRASS_BLOCK: 5
+      SAND: 4
+      GRAVEL: 4
+      GLASS: 6
+      SANDSTONE: 16
+      ANDESITE: 3
+      DIORITE: 3
+      GRANITE: 3
+      SMOOTH_STONE: 5
+      BRICKS: 40
+  ahsap:
+    isim: "<gold><bold>Ahsap"
+    ikon: OAK_LOG
+    slot: 11
+    urunler:
+      OAK_LOG: 16
+      SPRUCE_LOG: 16
+      BIRCH_LOG: 16
+      JUNGLE_LOG: 16
+      ACACIA_LOG: 16
+      DARK_OAK_LOG: 16
+      MANGROVE_LOG: 18
+      CHERRY_LOG: 18
+      PALE_OAK_LOG: 18
+      BAMBOO_BLOCK: 12
+      CRIMSON_STEM: 20
+      WARPED_STEM: 20
+  madenler:
+    isim: "<aqua><bold>Madenler"
+    ikon: DIAMOND
+    slot: 12
+    urunler:
+      COAL: 12
+      CHARCOAL: 12
+      COPPER_INGOT: 12
+      IRON_INGOT: 40
+      GOLD_INGOT: 60
+      REDSTONE: 8
+      LAPIS_LAZULI: 12
+      QUARTZ: 12
+      AMETHYST_SHARD: 16
+      EMERALD: 80
+      DIAMOND: 400
+      NETHERITE_SCRAP: 2000
+  tarim:
+    isim: "<green><bold>Tarim"
+    ikon: WHEAT
+    slot: 13
+    urunler:
+      WHEAT_SEEDS: 2
+      PUMPKIN_SEEDS: 6
+      MELON_SEEDS: 6
+      BEETROOT_SEEDS: 3
+      CARROT: 8
+      POTATO: 8
+      SUGAR_CANE: 8
+      CACTUS: 6
+      BAMBOO: 2
+      OAK_SAPLING: 12
+      SPRUCE_SAPLING: 12
+      BIRCH_SAPLING: 12
+      NETHER_WART: 12
+      COCOA_BEANS: 10
+  yiyecek:
+    isim: "<yellow><bold>Yiyecek"
+    ikon: COOKED_BEEF
+    slot: 14
+    urunler:
+      BREAD: 30
+      APPLE: 12
+      COOKED_BEEF: 20
+      COOKED_PORKCHOP: 20
+      COOKED_CHICKEN: 16
+      COOKED_MUTTON: 16
+      COOKED_COD: 14
+      COOKED_SALMON: 16
+      BAKED_POTATO: 12
+      GOLDEN_CARROT: 50
+      COOKIE: 8
+      PUMPKIN_PIE: 30
+  mob:
+    isim: "<red><bold>Mob Esyalari"
+    ikon: BONE
+    slot: 15
+    urunler:
+      ROTTEN_FLESH: 4
+      STRING: 10
+      SPIDER_EYE: 10
+      GUNPOWDER: 20
+      ENDER_PEARL: 50
+      SLIME_BALL: 25
+      LEATHER: 20
+      FEATHER: 8
+      INK_SAC: 10
+      PHANTOM_MEMBRANE: 40
+      RABBIT_HIDE: 10
+      MAGMA_CREAM: 30
+  nether:
+    isim: "<dark_red><bold>Nether ve End"
+    ikon: NETHERRACK
+    slot: 16
+    urunler:
+      NETHERRACK: 2
+      SOUL_SAND: 8
+      SOUL_SOIL: 8
+      BASALT: 4
+      BLACKSTONE: 5
+      GLOWSTONE_DUST: 12
+      BLAZE_ROD: 60
+      GHAST_TEAR: 150
+      CRYING_OBSIDIAN: 60
+      OBSIDIAN: 40
+      END_STONE: 6
+      CHORUS_FRUIT: 12
+  dekorasyon:
+    isim: "<light_purple><bold>Dekorasyon"
+    ikon: PEONY
+    slot: 20
+    urunler:
+      DANDELION: 6
+      POPPY: 6
+      BLUE_ORCHID: 8
+      ALLIUM: 8
+      SUNFLOWER: 10
+      LILAC: 10
+      PEONY: 10
+      WHITE_WOOL: 12
+      TERRACOTTA: 8
+      LANTERN: 40
+      FLOWER_POT: 20
+      PAINTING: 30
+      ITEM_FRAME: 30
+  redstone:
+    isim: "<red><bold>Redstone"
+    ikon: REDSTONE
+    slot: 21
+    urunler:
+      REDSTONE_TORCH: 12
+      REPEATER: 40
+      COMPARATOR: 60
+      PISTON: 80
+      STICKY_PISTON: 120
+      OBSERVER: 80
+      DISPENSER: 100
+      DROPPER: 50
+      HOPPER: 250
+      LEVER: 6
+      REDSTONE_LAMP: 80
+      TARGET: 40
+  araclar:
+    isim: "<white><bold>Araclar"
+    ikon: IRON_PICKAXE
+    slot: 22
+    urunler:
+      IRON_PICKAXE: 180
+      IRON_AXE: 180
+      IRON_SHOVEL: 80
+      IRON_SWORD: 120
+      BOW: 60
+      ARROW: 4
+      SHIELD: 80
+      FISHING_ROD: 50
+      SHEARS: 100
+      BUCKET: 150
+      TORCH: 4
+      COMPASS: 200
