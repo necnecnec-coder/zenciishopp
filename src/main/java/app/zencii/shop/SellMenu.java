@@ -32,18 +32,12 @@ final class SellMenu {
         }
 
         void draw() {
-            double total = 0;
-            for (int i = 0; i < AREA; i++) total += plugin.prices().value(inventory.getItem(i));
             for (int i = AREA; i < 54; i++) set(i, item(Material.BLACK_STAINED_GLASS_PANE, " "), null);
-            set(49, item(Material.GOLD_INGOT, "<gold><bold>Toplam: " + plugin.money(total),
-                    "<gray>Satilamayan esyalar geri verilir"), null);
         }
-
-        private Player owner;
 
         @Override
         void open(Player player) {
-            owner = player;
+            refresh(player);
             set(47, item(Material.LIME_CONCRETE, "<green><bold>SAT", "<gray>Tikla ve sat"), c -> {
                 sell(player, inventory, 0, AREA);
                 refresh(player);
@@ -62,7 +56,9 @@ final class SellMenu {
         void refresh(Player player) {
             double total = 0;
             for (int i = 0; i < AREA; i++) total += plugin.prices().value(inventory.getItem(i));
-            set(49, item(Material.GOLD_INGOT, "<gold><bold>Toplam: " + plugin.money(total),
+            set(49, item(Material.GOLD_INGOT,
+                    "<gold><bold>Toplam: " + plugin.money(plugin.withBonus(player, total)),
+                    "<gray>Rank bonusu: <green>%" + plugin.bonus(player),
                     "<gray>Satilamayan esyalar geri verilir"), null);
         }
 
@@ -122,6 +118,7 @@ final class SellMenu {
             plugin.send(player, "<red>Satilabilir esya yok. <gray>(Isimli, buyulu veya dolu esyalar satilmaz)");
             return;
         }
+        total = plugin.withBonus(player, total);
         if (!economy.depositPlayer(player, total).transactionSuccess()) {
             for (int i = start; i < end; i++) {
                 if (taken[i] != null) from.setItem(i, taken[i]);

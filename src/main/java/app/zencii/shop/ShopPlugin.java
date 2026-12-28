@@ -67,6 +67,28 @@ public final class ShopPlugin extends JavaPlugin implements Listener {
         return provider == null ? null : provider.getProvider();
     }
 
+    /**
+     * LuckPerms ile rank bonusu: zencii.shop.bonus.10 = %10 fazla satis parasi.
+     * En fazla %25; boylece marketten alip satmak yine kar ettirmez.
+     */
+    int bonus(Player player) {
+        int best = 0;
+        for (var info : player.getEffectivePermissions()) {
+            String permission = info.getPermission();
+            if (!info.getValue() || !permission.startsWith("zencii.shop.bonus.")) continue;
+            try {
+                best = Math.max(best, Integer.parseInt(permission.substring("zencii.shop.bonus.".length())));
+            } catch (NumberFormatException ignored) {
+                // sayi olmayan izin yok sayilir
+            }
+        }
+        return Math.min(25, best);
+    }
+
+    double withBonus(Player player, double total) {
+        return Math.floor(total * (100 + bonus(player))) / 100;
+    }
+
     String money(double amount) {
         Economy economy = economy();
         return economy == null ? String.format(Locale.US, "%,.2f", amount) : economy.format(amount);

@@ -15,5 +15,14 @@ Actions sekmesinden **ZenciiShop** dosyasini indir, `ZenciiShop.jar`'i `plugins`
 
     market: {slot: 34, esya: GOLD_INGOT, isim: "<gold>Market", aciklama: ["<gray>Marketi ac"], komut: "shop"}
 
+## LuckPerms
+Varsayilan olarak herkes `/shop` ve `/sell` kullanir, `/shopeditor` sadece op.
+
+    /lp group admin permission set zencii.shop.admin true
+    /lp group vip permission set zencii.shop.bonus.10 true
+    /lp group default permission set zencii.shop.sell false
+
+Satis bonusu en fazla %25 olur.
+
 ## Fiyatlar
 `shop.yml` alis fiyatlari, `prices.yml` satis fiyatlari. Dosyayi elle degistirirsen sunucuyu yeniden baslat.
